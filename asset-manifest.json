@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "ui/chronofracture-logo.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "ui/frames/button-obsidian-frame.png",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "ui/frames/panel-archive-frame.png",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "vfx/fracture-crack.png",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "vfx/echo-trail-mask.png",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "vfx/temporal-distortion.png",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "models/obsidian-monolith.glb",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "models/rift-portal.glb",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-rift.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-continue.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-chambers.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-daily.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-codex.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mode-settings.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/echo-1.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/echo-2.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/echo-3.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/echo-4.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/echo-5.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mastery-s.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mastery-a.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mastery-b.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "icons/mastery-c.svg",
+      "status": "planned",
+      "integration": "existing registry"
+    },
+    {
+      "path": "models/enemies/rift-stalker.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/enemies/aegis-warden.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/enemies/resonance-spire.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/bosses/temporal-guardian.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/player/temporal-wanderer.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/environment/chrono-lock.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    },
+    {
+      "path": "models/environment/conduit-pylon.glb",
+      "status": "planned",
+      "integration": "requires game integration"
+    }
+  ]
+}
